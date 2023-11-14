@@ -30,13 +30,16 @@ Rolled 1d100 once for every extra success on the attack.
 Crit if result < effect chance + Crit Chance - Target Crit Defense
 
 (Default chance of crit in brackets)
-- **Damage:** [100] multiplies damage by 1.5. (Default, though replaced)
-- **Break:** [70] Broken enemies have the stun chance increased by 40% when attacked.
+- **Damage:** [90] Multiplies damage by 1.5. (Default, though replaced)
+- **Break:** [70] Broken enemies have the chance of crit affects increased by 40% when attacked.
+- **Heavy:** [90] Multiplies damage by 2. Overrides damage.
 - **Stun:** [30] leaves opponent stunned.
 - **Pierce:** [50] Halves enemy armor score before damage calculation.
 
 # Growth
 
-For this demo, the only levels will be between 1 and 20. Leveling up allows for adding more to stats, leveling down removes scores from stats.
+For this demo, the only levels will be between 1 and 20. Leveling up allows for adding more to stats, leveling down removes scores from stats. Every level down, players should remove 6 points from stats. Level ups get to add 6.
 
-A level 1 character starts with 32 Attack, Defense, and Stamina and with 7 critical attack and defense.
+A level 1 character starts with 36 Attack, Defense, and Stamina and with 4 critical attack and defense.
+
+Level 20 character will have 60 in each base stat, with 25 in each critical focus.
